@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:29:02.395826+00:00",
+  "generated_at": "2026-12-08T13:50:54.870285+00:00",
   "status": "waiting",
   "orders_count": 1,
   "strategy": "wheel-final-v1",
@@ -7,11 +7,11 @@
   "broker_connected": false,
   "execution_context": "github_actions",
   "price_sha256": "772440e71b22a91244f9bfcee052946885dd096355d07e993d3163c055ee512b",
-  "workflow_run_url": "https://github.com/chuyuqin/Wheel-Strategy-FinTech535/actions/runs/47820473383",
-  "completed_session": "2026-12-04",
-  "target_session": "2026-12-07",
+  "workflow_run_url": "https://github.com/chuyuqin/Wheel-Strategy-FinTech535/actions/runs/48074553795",
+  "completed_session": "2026-12-07",
+  "target_session": "2026-12-08",
   "underlying": 272093,
-  "reason": "stale_prices: latest 2026-12-01 is 3 sessions behind 2026-12-04; maximum allowed 1",
+  "reason": "stale_prices: latest 2026-12-01 is 4 sessions behind 2026-12-07; maximum allowed 1",
   "new_orders_count": 0,
   "active_orders_count": 0,
   "orders_sha256": "9043604068acf1033d091698fda3345b4fdb282fc3e754be86a2a488a856d74c"
